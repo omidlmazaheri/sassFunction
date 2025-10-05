@@ -1,0 +1,49 @@
+.header {
+  background-color: status-color(primary);
+  color: white;
+  padding: $base-spacing * 2;
+
+  nav {
+    ul {
+      list-style: none;
+      display: flex;
+      gap: $base-spacing * 2;
+      padding: 0;
+      margin: 0;
+
+      li {
+        a {
+          color: white;
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}
+
+.card {
+  background-color: white;
+  padding: $base-spacing * 3;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  margin-bottom: $base-spacing * 3;
+
+  h5 {
+    margin-bottom: $base-spacing;
+  }
+
+  p {
+    margin-bottom: $base-spacing * 1.5;
+  }
+
+  button {
+    &.success { @include button-style(success); }
+    &.error   { @include button-style(error); }
+    &.warning { @include button-style(warning); }
+    &.info    { @include button-style(info); }
+  }
+}

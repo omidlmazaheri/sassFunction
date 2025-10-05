@@ -1,0 +1,13 @@
+@mixin button-style($type) {
+  background-color: map-get($colors, $type);
+  color: white;
+  padding: $base-spacing * 1.25 $base-spacing * 2;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+
+  &:hover {
+    background-color: lighten(map-get($colors, $type), 10%);
+  }
+}
